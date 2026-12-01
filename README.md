@@ -95,6 +95,7 @@ The initial corpus reviews the user's major AI-assisted projects with sufficient
 - Margins
 - The Bible Video Game
 - Trading / SwingRank
+- Keigans Consulting
 - Caelmor
 - Folio
 - Resonant

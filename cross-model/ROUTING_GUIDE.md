@@ -44,11 +44,14 @@ Public benchmarks disagree. Human Arena favors Opus 5.5; EQ-Bench short favors A
 
 For procedural 3D work, the [Caelmor owner-observed case](../models/codex/cases/2026-11-02-caelmor-procedural-architecture.md) supports guarded delegation, not a cost ranking: Luna High handled bounded geometry, backend/UI, research and QA under a Sol High integrator. No Medium-vs-High or single-lead control was run. Use scripts for deterministic checks/manifests; retain stronger judgment for global construction/access contracts and actual visual review. Require neutral function/region/status comparisons and human artistic acceptance after technical checks. See the [procedural asset baseline](../research/procedural-assets/PROCEDURAL_ASSET_BASELINE.md) for routing experiments and the validation ladder.
 
+For bounded static marketing sites, the [Keigans Stillwater case](../models/codex/cases/2026-12-01-keigans-stillwater-website-loop.md) provides a single level-B workflow example: Opus-led written creative direction, GPT-6 Luna Medium implementation, a separate review context, correction, full regression rerun, and a human acceptance gate. Six review findings were corrected; 205 browser assertions then passed. Final human acceptance, usage telemetry, and a matched cost/time comparison are absent. Use this as an owner-requested pilot sequence, not a general model or efficiency ranking.
+
 | Task bottleneck | Current best-supported role |
 |---|---|
 | Product definition / task shaping | ChatGPT |
 | Large end-to-end repo implementation with mature specs | Codex with a high-capability configuration when the integration burden justifies it |
 | Routine bounded implementation | Codex with a cost-efficient capable configuration such as the observed Terra High workflow |
+| Bounded static marketing site with an explicit creative direction | Opus handoff → GPT-6 Luna Medium implementation → independent review → correction → human acceptance; provisional single-case evidence only |
 | Architecture/governance judgment | High-reasoning ChatGPT/Claude reviewer |
 | Live Studio/Blender integration | Claude Code or another code agent with the relevant MCP/environment access |
 | 3D base generation | Tripo 3D |
