@@ -58,6 +58,10 @@ The Modular CRM repository permanently adopted this after the Agentic AI result.
 
 ## Verification lessons
 
+### Contract-guided website assembly — 2026-11-30
+
+[The bounded assembly case](cases/2026-11-30-web-toolkit-assembly.md) compares two GPT-6 Luna Medium runs on one service-site brief. The schema-assisted run inherited reusable browser behavior and authored less source. It required a validation correction. The from-scratch output was smaller in the browser and had one accessible-name defect. The comparison supports testing the workflow on additional briefs before drawing cost or routing conclusions.
+
 ### Caelmor procedural architecture — 2026-11-02–03
 
 [PR #85 retrospective](cases/2026-11-02-caelmor-procedural-architecture.md) documents `gpt-6.1-sol` High with 15 actual `gpt-6-luna` High worker sessions. Bounded geometry/backend/tests/research were delegable, but roof/frame collisions, regional sameness and weak wealth readability required integration review, real renders and owner correction. Technical matrices and geometry hashes did not establish artistic acceptance.
