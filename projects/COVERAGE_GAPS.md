@@ -4,6 +4,10 @@ This file prevents the repository from pretending the current audit is more comp
 
 ## Repositories visible but not yet strongly correlated to ChatGPT prompt → AI output → user reaction
 
+### Keigans Consulting
+
+The [Stillwater website case](../models/codex/cases/2026-12-01-keigans-stillwater-website-loop.md) links the creative spec, implementation, independent review, correction and browser test record. This closes one bounded static-site chain at evidence level B. It does not establish final owner acceptance, real-client performance, production behavior, model cost/time, or a matched workflow comparison.
+
 ### Caelmor
 
 Repository:
