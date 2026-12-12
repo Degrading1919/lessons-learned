@@ -1,6 +1,6 @@
 # Public Model Baselines
 
-_Last researched: 2026-11-11_
+_Latest focused update: 2026-12-12_
 
 This directory records **research priors** for model routing before the project owner has enough direct evidence to form a personal conclusion.
 
@@ -16,7 +16,9 @@ A personal case answers:
 
 Personal evidence is allowed to override a baseline.
 
-## Newly released high-end model
+## Newly released high-end models
+
+- [GPT-6.3 Astra — December 12 public baseline](../research/models/2026-12-12-gpt-6-3-astra-release-baseline.md) — independent v5.0.2 benchmarks, API and subscription economics, launch-day user reports, visual/3D, persistent reasoning and narrative routing.
 
 - [Claude Fable 5.2 — November 11 provider, independent, Reddit and creative-writing baseline](../research/models/2026-11-11-claude-fable-5-2-release-baseline.md). Includes subscription restrictions, effort economics, disagreement in early user experience and a Caelmor role recommendation. Public evidence only.
 
@@ -42,7 +44,7 @@ The initial baseline includes models that are current enough, distinctive enough
 
 | Provider | Models / families covered |
 |---|---|
-| OpenAI | GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna; historical GPT-6/5.6 tiers |
+| OpenAI | GPT-6.3 Astra; Sol 6.2 as a current benchmark comparator; GPT-6 Luna; historical GPT-6/6.1/5.6 tiers |
 | Anthropic | Claude Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5, Opus 4.8; historical Fable 5.1 and restricted Mythos 5.2 |
 | Google | Gemini 4 Argon (globally accessible); Gemini 3.8 Flash |
 | Meta | Muse Spark 1.3; Llama 4 Maverick; Llama 4 Scout |
@@ -62,7 +64,7 @@ Each provider file separates:
 
 Artificial Analysis changed its Intelligence Index to v4.3 in September 2026. Scores from older v4.1/v4.2 releases are not directly comparable with current v4.3 scores.
 
-Prefer current model pages when comparing models today. Preserve older numbers only when reconstructing what the public prior was at the time of a historical case.
+December Astra research uses v5.0.2; November Fable research uses v5.0.1. Compare scores only using matched index versions and contemporaneous benchmark pages. Prefer current model pages when comparing models today. Preserve older numbers only when reconstructing what the public prior was at the time of a historical case.
 
 ## Harness warning
 
