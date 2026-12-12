@@ -2,6 +2,24 @@
 
 This is a current routing heuristic derived from the user's own project evidence. It is not a permanent ranking.
 
+## GPT-6.3 Astra release routing — 2026-12-12
+
+**Public prior, not owner-tested.** [Full report](../research/models/2026-12-12-gpt-6-3-astra-release-baseline.md). This focused update supersedes the older Astra routing recommendation, without rewriting prior personal cases.
+
+| Bottleneck | Initial candidate |
+|---|---|
+| Serious daily engineering / integration | Astra 6.3 Medium versus Sol 6.2 High; High Astra for harder work |
+| Architecture and independent review | Astra 6.3 High; Fable 5.2 remains alternative |
+| Visual frontend, 3D, gameplay/animation review | Astra 6.3 Medium/High challenger to Opus/Gemini; test actual visuals and artifacts |
+| Bounded routine implementation | Sol or Luna when cheaper accepted-task yield is demonstrated |
+| Hard long-running, self-verifiable job | Persistent Astra 6.3 isolated trial, with explicit scope and cost boundaries |
+| Lore/dialogue/branching quests | Astra 6.3 Medium/High independent challenger, not proven literary or canon winner |
+
+- AA v5.0.2: Medium 57/$1.01/2.2 min vs Sol 6.2 Max 57/$1.01/12.2 min; High 61/$1.95; Max 64/$6.13 vs Fable 5.2 65/$26.54. These are API benchmark averages, not subscription quota conversions.
+- Included Astra usage ~3x 6.2 on eligible plans; initial user logs support it. Fast promotion through Dec 31. A matched short Plus test still found Astra Medium cost twice the displayed five-hour quota of Sol Medium.
+- AA hallucination metric worsened; keep source grounding and independent tests. Provider reports some increased scope overreach; constrain permissions. Persistent not automatically stronger than Max.
+- Do not convert visual design or personality scores to literary rankings. Use the existing narrative and harness evaluation protocols.
+
 ## Fable 5.2 release routing — 2026-11-11
 
 **Public prior only, not owner-observed.** [Full research](../research/models/2026-11-11-claude-fable-5-2-release-baseline.md).
