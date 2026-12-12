@@ -129,6 +129,10 @@ For Anthropic, see the [2026-09-24 Anthropic Reddit/efficiency field guide](rese
 
 For the current post-September releases, see the [2026-10-04 new-model release update](research/models/2026-10-04-new-model-release-update.md), covering GPT-6.1 Sol, Claude Sonnet 5.5, and Gemini 4 Argon, plus unreleased-model watchlist checks.
 
+## December 12 Astra 6.3 release research
+
+[GPT-6.3 Astra public baseline](research/models/2026-12-12-gpt-6-3-astra-release-baseline.md) records the official threefold included usage increase, independent v5.0.2 effort/cost comparison, first-day human reports, visual/3D capabilities, persistent reasoning, and counterexamples. Medium/High is the new high-judgment candidate; ordinary work still requires comparison with Sol/Luna. No fabricated owner preference or matched task result.
+
 ## November 11 Fable 5.2 release research
 
 [Claude Fable 5.2 public baseline](research/models/2026-11-11-claude-fable-5-2-release-baseline.md) reconciles Anthropic's launch claims, independent v5 benchmark results, two-day community reports, subscription usage and a writing-specific comparison. Fable 5.1's v4.3 historical metrics are retained without invalid numeric cross-version comparison. Caelmor remains canon-gated.
