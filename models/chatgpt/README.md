@@ -62,3 +62,8 @@ The Bitburner workflow explicitly separated generic strategy knowledge from fork
 ## Evidence limits
 
 Some ChatGPT project work is conversational and has no standalone GitHub artifact. Those cases should be treated as preference/process evidence until an artifact or downstream result is linked.
+
+
+## GPT-6.3 Astra public prior — December 12, 2026
+
+[Release research](../../research/models/2026-12-12-gpt-6-3-astra-release-baseline.md) supports stronger visual and technical collaboration, lower included-usage burn relative to 6.2, and audiovisual analysis. Creative prose/canon superiority remains unproven despite improved AA warmth/imagination proxies. Test against existing Opus and Gemini candidates on frozen sources. Source check answers because the new model's AA-Omniscience hallucination rate regressed. No owner-run case implied.
