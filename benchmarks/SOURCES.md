@@ -1,8 +1,22 @@
 # Benchmark and Public-Prior Sources
 
-_Last reviewed: 2026-11-11_
+_Latest focused review: 2026-12-12_
 
 These sources are used only to establish public priors and context. They do not override the project owner's direct evidence.
+
+## December 2026: GPT-6.3 Astra
+
+**Provider:** https://openai.com/index/introducing-gpt-6-3-astra/ ; https://developers.openai.com/api/docs/models/gpt-6.3-astra ; https://developers.openai.com/api/docs/guides/persistent-reasoning ; https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex
+
+- Release December 11; model and service specifications, included usage, provider evaluations and acknowledged scope-overreach risk. Fast usage promotion ends December 31; keep API and subscription accounting distinct.
+
+**Independent:** https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence ; https://artificialanalysis.ai/models/gpt-6-3-astra ; https://artificialanalysis.ai/providers/openai/ ; https://www.vals.ai/models/openai_gpt-6.3-astra ; https://www.vals.ai/benchmarks/code-migration-v1-1 ; https://www.vals.ai/benchmarks/vcb-1-100-v1-1 ; https://arena.ai/leaderboard ; https://arena.ai/leaderboard/chat/text/creative-writing
+
+- Dec 11–12 snapshot: AA v5.0.2 effort/cost, personality proxies, regressions, harness-aware coding; Vals coding and science results, including counterexample; WebDev Arena and no retrieved new human literary score. Preserve version and task scope.
+
+**Community:** https://www.reddit.com/r/codex/comments/1yilbbd/first_impressions_of_astra_63/ ; https://www.reddit.com/r/codex/comments/1yiosn4/initial_astra_63_experience/ ; https://www.reddit.com/r/codex/comments/1yj2zmz/astra_63_allowance_measured_its_good_gpt_models/ ; https://www.reddit.com/r/codex/comments/1yiy5aa/63_astra_seems_to_have_the_promised_3x_limits_vs/ ; https://www.reddit.com/r/OpenAI/comments/1yioji0/gpt63_astra_is_a_beast_at_3d_and_costs_nothing_o/ ; https://www.reddit.com/r/codex/comments/1yj0nph/i_tested_astra_63_vs_sol_62_at_medium_thinking/ ; https://www.reddit.com/r/codex/comments/1yiqc5n/63_is_too_good_i_cant_give_it_enough_to_do_to/
+
+- First-day reports of increased allowance, visual work, technical progress, comparison with Sol, 3D reconstruction. Self-reported, small or unmatched workloads, affected by reset and promotion. No representative long-term consensus. [Detailed source-by-source discussion](../research/models/2026-12-12-gpt-6-3-astra-release-baseline.md).
 
 ## November 2026: Fable 5.2 and Mythos 5.2
 
