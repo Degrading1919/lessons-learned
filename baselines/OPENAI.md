@@ -1,11 +1,47 @@
 # OpenAI Baseline
 
-_Last researched: 2026-10-04_
+_Astra release update: 2026-12-12; earlier family research: 2026-10-04_
 
 For historical launch-week detail, see the [2026-09-24 OpenAI field guide](../research/openai/2026-09-24-reddit-field-guide.md).  
-For the latest release delta, see [2026-10-04 model release update](../research/models/2026-10-04-new-model-release-update.md).
+For the current flagship, see [December 12 Astra 6.3 release baseline](../research/models/2026-12-12-gpt-6-3-astra-release-baseline.md). The [October 4 model release update](../research/models/2026-10-04-new-model-release-update.md) remains historical. This is a focused Astra refresh, not a full re-audit of all OpenAI releases.
 
-## Current general-purpose routing set
+## December 12 routing update: GPT-6.3 Astra
+
+Released December 11, 2026. Public-prior confidence medium; community confidence low (one day).
+
+| Model / mode | Best initial role | Main caveat |
+|---|---|---|
+| Astra 6.3 Medium | Serious daily engineering, UI, visual iteration, integration | Still not necessarily cheaper than Sol Medium in subscription quota |
+| Astra 6.3 High | Difficult architecture, review, cross-system work | Escalation must earn its cost |
+| Astra 6.3 XHigh/Max | Hard, unresolved problems | Diminishing broad-index return; Max costs more than 6.2 Max |
+| Astra 6.3 Persistent | Isolated, hard, objectively verifiable long-running task | Not a fixed effort; costly; tightly bound authority and scope |
+| Sol 6.2 | Routine engineering comparator | Newer than 6.1; full public-opinion baseline not yet audited |
+| Luna | Bounded workers with cheap verification | Keep acceptance gates |
+
+### Current Astra specification and effort economics
+
+API `gpt-6.3-astra`, 1.05M context, 922K max input, 128K max output, audio/video understanding. Standard per million fresh/cache-read/output: **$8/$0.40/$40**; above 272K input entire request costs $16/$0.80/$60. Cache writes extra ($10/M 30min; $20/M 12h at short context; doubled at long context). Fast API 2x Standard, Batch half, no Ultrafast. See [API model reference](https://developers.openai.com/api/docs/models/gpt-6.3-astra).
+
+| Effort | AA v5.0.2 score | USD/task | Mean min/task |
+|---|---:|---:|---:|
+| Low | 43 | 0.39 | 1.0 |
+| Medium | 57 | 1.01 | 2.2 |
+| High | 61 | 1.95 | 4.1 |
+| XHigh | 62 | 2.74 | 5.6 |
+| Max | 64 | 6.13 | 12.5 |
+| Persistent | 63 | ~3x Max | not captured |
+
+[AA release analysis](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence): Max trails Fable 5.2 by one rounded index point at $6.13 vs $26.54. Medium matches Sol 6.2 Max at 57/$1.01, finishes in 2.2 vs 12.2 min. Astra 6.3 Max is more expensive than 6.2 Max ($4.00), despite unchanged list prices. Do not compare against September v4.3 scores. Codex+6.3 Coding Agent Index 55 still trails Fable 5.2/Claude Code 58 and Neon/Antigravity 59.
+
+### Community and usage
+
+[Official release](https://openai.com/index/introducing-gpt-6-3-astra/) and [plan guidance](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) establish ~3x included allowance vs 6.2 on eligible plans, not cheaper credits or API. Fast mode Standard usage rate promotion through Dec 31. Two independent self-reported log studies estimate ~3.05x. Initial praise emphasizes quota, visual quality, debugging/review, 3D and engineering; counterexamples include a Plus comparison where Astra Medium consumed 4% five-hour vs Sol Medium 2%, and worse wall time on three small tasks. AA-Omniscience hallucination rate rose to 64% vs 59%; verify facts. OpenAI acknowledges some increased scope overreach. Persistent beta can run toward a 24h deadline; on AA broad index costs ~3x Max without better aggregate score. Use isolated workspace and objectively testable scope.
+
+**Creative prior:** promising frontend/3D results, warmth and imagination proxies improved; no retrieved human creative-writing score for 6.3 as of Dec 12. Use as independent Caelmor narrative challenger only with frozen canon and blind acceptance, not replacement for Opus/Gemini based on technical scores.
+
+[Full report, sources, community comparisons and project-specific tests](../research/models/2026-12-12-gpt-6-3-astra-release-baseline.md).
+
+## Historical October general-purpose routing set
 
 | Model | Public-prior role | Strong suits | Main cautions | Confidence |
 |---|---|---|---|---|
@@ -17,7 +53,7 @@ For the latest release delta, see [2026-10-04 model release update](../research/
 | **GPT-5.6 Terra** | Forgiving implementation underdog | moderately ambiguous repo work, lower prompting burden | weak current API Pareto position | High owner evidence |
 | **GPT-5.6 Luna** | Legacy worker fallback | bounded cheap work | economically superseded by 6 Luna | High historical |
 
-## Current API economics
+## Historical October API economics
 
 | Model | Input / 1M | Cached input / 1M | Output / 1M |
 |---|---:|---:|---:|
@@ -26,7 +62,7 @@ For the latest release delta, see [2026-10-04 model release update](../research/
 | GPT-6 Sol | $2.00 | $0.20 | $10.00 |
 | GPT-6 Luna | $0.10 | $0.01 | $0.50 |
 
-OpenAI now explicitly recommends Astra for the most demanding work, GPT-6.1 Sol for near-Astra complex work at lower cost, and Luna for focused high-volume work.
+At the October snapshot OpenAI recommended the original Astra for the hardest work, 6.1 Sol for complex work, and Luna for focused high-volume work. Refer to the December overlay above for Astra 6.3.
 
 Sources:
 
@@ -123,7 +159,7 @@ GPT-6 Sol remains in the corpus because its September launch evidence matters hi
 
 Historical cases must keep their original model label.
 
-## Current owner-oriented OpenAI routing
+## Historical October owner-oriented OpenAI routing
 
 - **Astra Medium/High:** architecture, extreme ambiguity, final review.
 - **GPT-6.1 Sol High/XHigh:** serious daily coding and agent work.
