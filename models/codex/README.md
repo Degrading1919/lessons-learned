@@ -121,3 +121,8 @@ GPT-6.1 Sol's main public tradeoff is unusual: very strong work-per-quota but po
 See [2026-10-04 model release update](../../research/models/2026-10-04-new-model-release-update.md).
 
 Historical GPT-5.6 cases remain owner evidence and must not be relabeled.
+
+
+## GPT-6.3 Astra public prior — December 12, 2026
+
+[Release baseline](../../research/models/2026-12-12-gpt-6-3-astra-release-baseline.md): Astra Medium/High is now a plausible serious daily engineering and review candidate rather than scarce-only escalation, owing to improved task efficiency and 3x included usage versus 6.2. Sol 6.2 remains a routine-work comparator and Luna a bounded worker. Test the same task and repo commit; log effort, CLI version, speed mode, tools, subagents, cost/quota and accepted quality. Fast usage promotion ends Dec 31. Persistent mode is distinct from fixed effort; use isolated worktree, bounded authority and objective verification. Preserve all historical owner evidence.
