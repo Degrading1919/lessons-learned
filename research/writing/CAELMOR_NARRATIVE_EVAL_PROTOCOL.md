@@ -4,6 +4,8 @@
 **Status:** Proposed experiment; no observed runs or winner  
 **Goal:** Select the best *practical setup* for writing Caelmor material without violating canon.
 
+**December 19 Astra 6.3 update:** [First-week field guide](../models/2026-12-19-gpt-6-3-astra-first-week-field-guide.md) now includes human Arena creative-writing (Max #2, 1,534±22, 874 votes; rank range 1–8) and Lech Mazur LLM-judged short fiction (High #1, overlapping with Astra 6.2). Promote Astra 6.3 High into the leading *test candidate set*, not production canon authority. Max is an optional separately labeled Arena-comparable arm if quota permits; retain Opus and Gemini Carbon/Argon where available. Community editing reports diverge, and independent source/revision fidelity is untested; retain frozen source, blind director choice and hard canon gate.
+
 **December 12 Astra 6.3 update:** [Astra 6.3 release baseline](../models/2026-12-12-gpt-6-3-astra-release-baseline.md) supports adding **Astra 6.3 Medium/High** as the current OpenAI prose/quest challenger in place of original Astra for new trials. Improved visual design, warmth and imagination proxies do not establish literary preference or canon accuracy. Use frozen sources, blind director preference and canon hard gate. AA factual abstention performance worsened; require source-backed validation.
 
 **November 11 Fable 5.2 update:** The [new Fable 5.2 evidence](../models/2026-11-11-claude-fable-5-2-release-baseline.md) warrants adding **Fable 5.2 Medium and High** as optional quest-structure / canon-conflict challengers. Do not treat its #1 *technical* intelligence benchmark or early ToneBench scripts as proof of literary/canon superiority. If testing it, use one frozen approved source packet and score hard canon gates, author-blind prose preference and quota/correction burden. Keep Fable 5.1 as a historical control rather than automatically adding both at full expensive effort.
@@ -18,7 +20,7 @@ Game canon and source constraints come from the Creative Director and current ap
 
 ## Candidate test matrix
 
-Start with **Claude Opus 5.5 High** versus **GPT-6 Astra High**. Add **Claude Fable 5.1 High** or **Opus 5** if available; consider Gemini 4 Argon and a cheaper Sonnet/6.1 Sol worker. Keep **model, effort, and harness** separate. Compare Chat/desktop text-only separately from Work-with-repo access; do not confuse superior retrieval with superior base prose. Use the same prompt, source files, word budget, tool permissions, and revision turns.
+Start with **Claude Opus 5.5 High** versus **GPT-6.3 Astra High**; add **Gemini 4 Carbon or Argon High** if accessible. Consider Astra 6.3 Medium or Max as separate effort arms, Fable 5.2 High, and a cheaper Sonnet/Sol worker; preserve older Astra/Fable 5.1 as historical controls where useful. Keep **model, effort, and harness** separate. Compare Chat/desktop text-only separately from Work-with-repo access; do not confuse superior retrieval with superior base prose. Use the same prompt, source files, word budget, tool permissions, and revision turns.
 
 ## Four blind tasks (at least two seeds each)
 

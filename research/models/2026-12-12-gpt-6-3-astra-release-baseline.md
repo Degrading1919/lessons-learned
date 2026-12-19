@@ -2,6 +2,8 @@
 
 **Research date:** 2026-12-12 | **Release:** 2026-12-11 | **Evidence:** public prior only, launch-day community sample. No owner-executed matched evaluation is implied.
 
+**Follow-up (2026-12-19):** See the [first-week field guide](2026-12-19-gpt-6-3-astra-first-week-field-guide.md) for human-rated writing, agent coding/visual evidence, conflicting established-repo experiences, shared usage and reported regression incidents. Current Fast-at-Standard promotion is documented for eligible Business Standard/Premium only. The launch measurements below remain historical.
+
 ## Decision summary
 
 Astra 6.3 is the first Astra generation in this corpus worth testing as a regular high-judgment implementation model, not just an expensive emergency escalation. The decisive changes are the advertised 3x included subscription usage versus 6.2, strong Medium/High economics, improved visual work and new audio/video perception. It is not a universal replacement for Sol, Luna, Opus or Fable. Source accuracy, scope discipline, real-world implementation quality, and sustained quota economics still require verification.

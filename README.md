@@ -129,6 +129,10 @@ For Anthropic, see the [2026-09-24 Anthropic Reddit/efficiency field guide](rese
 
 For the current post-September releases, see the [2026-10-04 new-model release update](research/models/2026-10-04-new-model-release-update.md), covering GPT-6.1 Sol, Claude Sonnet 5.5, and Gemini 4 Argon, plus unreleased-model watchlist checks.
 
+## December 19 Astra 6.3 first-week research
+
+[GPT-6.3 Astra first-week field guide](research/models/2026-12-19-gpt-6-3-astra-first-week-field-guide.md) updates the provisional routing baseline using human WebDev/creative-writing votes, real Agent Arena traces, code-review evaluations, engineering field reports and counterexamples. Medium remains a serious high-judgment candidate; established-codebase scope/verification failures, reported quota/cache anomalies and the changed shared usage policy qualify the launch optimism. No confirmed model nerf or owner bake-off.
+
 ## December 12 Astra 6.3 release research
 
 [GPT-6.3 Astra public baseline](research/models/2026-12-12-gpt-6-3-astra-release-baseline.md) records the official threefold included usage increase, independent v5.0.2 effort/cost comparison, first-day human reports, visual/3D capabilities, persistent reasoning, and counterexamples. Medium/High is the new high-judgment candidate; ordinary work still requires comparison with Sol/Luna. No fabricated owner preference or matched task result.

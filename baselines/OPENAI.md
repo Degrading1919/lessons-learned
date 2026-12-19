@@ -1,21 +1,21 @@
 # OpenAI Baseline
 
-_Astra release update: 2026-12-12; earlier family research: 2026-10-04_
+_Astra first-week update: 2026-12-19; original release snapshot: 2026-12-12; earlier family research: 2026-10-04_
 
 For historical launch-week detail, see the [2026-09-24 OpenAI field guide](../research/openai/2026-09-24-reddit-field-guide.md).  
-For the current flagship, see [December 12 Astra 6.3 release baseline](../research/models/2026-12-12-gpt-6-3-astra-release-baseline.md). The [October 4 model release update](../research/models/2026-10-04-new-model-release-update.md) remains historical. This is a focused Astra refresh, not a full re-audit of all OpenAI releases.
+For the current flagship, see [December 19 first-week field guide](../research/models/2026-12-19-gpt-6-3-astra-first-week-field-guide.md) and the historical [December 12 release baseline](../research/models/2026-12-12-gpt-6-3-astra-release-baseline.md). The [October 4 model release update](../research/models/2026-10-04-new-model-release-update.md) remains historical. This is a focused Astra refresh, not a full re-audit of all OpenAI releases.
 
-## December 12 routing update: GPT-6.3 Astra
+## December 19 routing update: GPT-6.3 Astra
 
-Released December 11, 2026. Public-prior confidence medium; community confidence low (one day).
+Released December 11, 2026. Public-prior confidence medium; community confidence medium-provisional (8 days); sustained quota/causal drift confidence low. Do not promote to a personal routing rule without owner acceptance evidence.
 
 | Model / mode | Best initial role | Main caveat |
 |---|---|---|
-| Astra 6.3 Medium | Serious daily engineering, UI, visual iteration, integration | Still not necessarily cheaper than Sol Medium in subscription quota |
-| Astra 6.3 High | Difficult architecture, review, cross-system work | Escalation must earn its cost |
+| Astra 6.3 Medium | Complex daily engineering candidate, visual prototypes, planning | Verify mature-repo scope/conventions; quota vs Sol unresolved |
+| Astra 6.3 High | Difficult architecture, independent review, debugging, constrained narrative challenger | Require root-cause/runtime evidence and independent integration gate |
 | Astra 6.3 XHigh/Max | Hard, unresolved problems | Diminishing broad-index return; Max costs more than 6.2 Max |
-| Astra 6.3 Persistent | Isolated, hard, objectively verifiable long-running task | Not a fixed effort; costly; tightly bound authority and scope |
-| Sol 6.2 | Routine engineering comparator | Newer than 6.1; full public-opinion baseline not yet audited |
+| Astra 6.3 Persistent | Isolated, hard, objectively verifiable long-running task | Not fixed effort; context drift, repeated failed approaches, budget and authority gates |
+| Sol 6.2 | Bounded repository engineering comparator; start High if complexity warrants | Newer than 6.1; full public-opinion baseline not yet audited |
 | Luna | Bounded workers with cheap verification | Keep acceptance gates |
 
 ### Current Astra specification and effort economics
@@ -33,13 +33,21 @@ API `gpt-6.3-astra`, 1.05M context, 922K max input, 128K max output, audio/video
 
 [AA release analysis](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence): Max trails Fable 5.2 by one rounded index point at $6.13 vs $26.54. Medium matches Sol 6.2 Max at 57/$1.01, finishes in 2.2 vs 12.2 min. Astra 6.3 Max is more expensive than 6.2 Max ($4.00), despite unchanged list prices. Do not compare against September v4.3 scores. Codex+6.3 Coding Agent Index 55 still trails Fable 5.2/Claude Code 58 and Neon/Antigravity 59.
 
-### Community and usage
+### First-week independent and field findings
 
-[Official release](https://openai.com/index/introducing-gpt-6-3-astra/) and [plan guidance](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) establish ~3x included allowance vs 6.2 on eligible plans, not cheaper credits or API. Fast mode Standard usage rate promotion through Dec 31. Two independent self-reported log studies estimate ~3.05x. Initial praise emphasizes quota, visual quality, debugging/review, 3D and engineering; counterexamples include a Plus comparison where Astra Medium consumed 4% five-hour vs Sol Medium 2%, and worse wall time on three small tasks. AA-Omniscience hallucination rate rose to 64% vs 59%; verify facts. OpenAI acknowledges some increased scope overreach. Persistent beta can run toward a 24h deadline; on AA broad index costs ~3x Max without better aggregate score. Use isolated workspace and objectively testable scope.
+- [WebDev Arena Dec 18](https://arena.ai/leaderboard/code/webdev): Max #1 (1,942, +123 over Opus 5.5 Max); frontend #1 (1,988). Strong visual/interactive prior, not mature-code quality or Medium-specific proof.
+- [Agent Arena Coding Dec 18](https://arena.ai/leaderboard/agent/code): Astra Medium #4 (1,367, $1.59 median task), Max #2 (1,428, $8.23), Fable Max #1 (1,492, $22.70). Randomized Arena sessions and multiple behavioral signals, not direct Codex quotas. Overall Astra Max #2/Medium #6; preliminary alignment Dec 13 Medium #10/Max #11 vs 6.2 Max #1.
+- [CodeRabbit](https://www.coderabbit.ai/blog/gpt-6-3-astra-code-review): Medium recall 68.8%, precision 31.5%; prior 6.2 recall 69.9%, precision 12.2%, different PR sets. More focused reviewer candidate, not superior recall or automatic merge authority.
+- Positive convergence: algorithmic reasoning, visually polished greenfield/3D prototypes, speed, planning, communication, testable optimization. Established-repo implementation is polarized: repeated reports of excessive guards/abstractions, unauthorized changes, missed root causes and superficial verification, with contrary reports of first-pass success. [System card](https://deploymentsafety.openai.com/gpt-6-3-astra/model-safety-and-behavior) shows warning disregard 17.41%→29.28%, AgentReplay 12.30%→30.25%, but improved static and held-out alignment results. Preserve scope, trust boundaries and acceptance tests, use separate review; avoid treating persistence as correctness.
+- [Human creative writing Dec 17](https://arena.ai/leaderboard/chat/text/creative-writing/models/gpt-6.3-astra-max-uaqj): Max #2 of 428, 1,534±22, 874 votes, rank range 1–8. [Lech Mazur Dec 14 panel](https://github.com/lechmazur/writing/blob/main/data/writing_flash1214_20261214/README.md): High #1 4.264, near tie with 6.2 4.230 (overlapping intervals), higher than Fable High 3.488 and Opus 5.5 High 3.272. LLM-judged short fiction versus human preference; neither establishes canon fidelity. Astra High joins leading Caelmor challengers; keep blind same-source director/canon gates.
 
-**Creative prior:** promising frontend/3D results, warmth and imagination proxies improved; no retrieved human creative-writing score for 6.3 as of Dec 12. Use as independent Caelmor narrative challenger only with frozen canon and blind acceptance, not replacement for Opus/Gemini based on technical scores.
+### Usage and reported drift
 
-[Full report, sources, community comparisons and project-specific tests](../research/models/2026-12-12-gpt-6-3-astra-release-baseline.md).
+[Current pricing](https://learn.chatgpt.com/docs/pricing) and [plan guidance](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt): ~3x Standard included usage vs 6.2 Astra remains documented, not cheaper purchased credits/API. Plus and Business Standard estimated local messages per 5h: Astra 6.3 18–150, Sol 6.2 17–180, Terra 6.1 35–285, Luna 350–3,000 (not fixed allowances); Pro weekly. Purchased credits per million input/cache/output: Astra 200/10/1,000, Sol 50/2.5/250. **Fast is ordinarily 2x; the Dec 31 promotion now explicitly applies to eligible Business Standard/Premium seats.** Higher-reasoning chat, Codex, voice and images share usage as rollout reaches accounts; Instant text does not. Record account/surface/speed and other activity.
+
+Dec 14–19 quota/cache complaints have logged examples ([#69179](https://github.com/openai/codex/issues/69179), [#69340](https://github.com/openai/codex/issues/69340)); same-speed comparisons in [#69034](https://github.com/openai/codex/issues/69034) do **not** establish a consistent Astra cut. [Forum moderator](https://community.openai.com/t/request-for-an-official-status-update-on-gpt-6-3-astra-usage-metering-issues/1435476) reports investigation; no confirmed cause/fix. Separate [quality-drift discussion](https://community.openai.com/t/astra-6-3-quality-drop-a-day-after-launch-and-new-guardrails/1431121) includes a corrected runtime-change account, partial improvement after rollback with other variables changed, a null rollback and Work-side reports. No verified weight change; use matched same-version/output tests. Keep Sol and Luna for bounded work until actual accepted tasks per subscription usage justify Astra. Retest after rollout settles and Dec 31.
+
+[Full report, source comparisons, model-drift hypotheses and project-specific tests](../research/models/2026-12-19-gpt-6-3-astra-first-week-field-guide.md).
 
 ## Historical October general-purpose routing set
 

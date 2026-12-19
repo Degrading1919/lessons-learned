@@ -1,6 +1,6 @@
 # Public Model Baselines
 
-_Latest focused update: 2026-12-12_
+_Latest focused update: 2026-12-19_
 
 This directory records **research priors** for model routing before the project owner has enough direct evidence to form a personal conclusion.
 
@@ -18,7 +18,8 @@ Personal evidence is allowed to override a baseline.
 
 ## Newly released high-end models
 
-- [GPT-6.3 Astra — December 12 public baseline](../research/models/2026-12-12-gpt-6-3-astra-release-baseline.md) — independent v5.0.2 benchmarks, API and subscription economics, launch-day user reports, visual/3D, persistent reasoning and narrative routing.
+- [GPT-6.3 Astra — December 19 first-week baseline](../research/models/2026-12-19-gpt-6-3-astra-first-week-field-guide.md) — dated visual/coding/narrative benchmark updates, polarized implementation experience, usage/quality incident investigation, practical routing and verification gates.
+- [GPT-6.3 Astra — December 12 release snapshot](../research/models/2026-12-12-gpt-6-3-astra-release-baseline.md) — independent v5.0.2 benchmarks, API and subscription economics, launch-day user reports, visual/3D, persistent reasoning and narrative routing.
 
 - [Claude Fable 5.2 — November 11 provider, independent, Reddit and creative-writing baseline](../research/models/2026-11-11-claude-fable-5-2-release-baseline.md). Includes subscription restrictions, effort economics, disagreement in early user experience and a Caelmor role recommendation. Public evidence only.
 

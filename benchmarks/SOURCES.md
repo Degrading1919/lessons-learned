@@ -1,10 +1,21 @@
 # Benchmark and Public-Prior Sources
 
-_Latest focused review: 2026-12-12_
+_Latest focused review: 2026-12-19_
 
 These sources are used only to establish public priors and context. They do not override the project owner's direct evidence.
 
-## December 2026: GPT-6.3 Astra
+## December 19, 2026: GPT-6.3 Astra first-week follow-up
+
+See [dated field guide](../research/models/2026-12-19-gpt-6-3-astra-first-week-field-guide.md) for source-level report dates, exact effort, matched/partially matched evidence and limitations.
+
+- **Human preference:** [WebDev Arena](https://arena.ai/leaderboard/code/webdev), [Frontend Arena](https://arena.ai/leaderboard/code/webdev/frontend) (Dec 18); [Creative Writing model entry](https://arena.ai/leaderboard/chat/text/creative-writing/models/gpt-6.3-astra-max-uaqj) (Dec 17). Generated app and text preference, not implementation maintainability/canon fidelity.
+- **Real-session benchmark:** [Agent Coding](https://arena.ai/leaderboard/agent/code), [Agent overall](https://arena.ai/leaderboard/agent), [Work](https://arena.ai/leaderboard/agent/work?rankBy=labs) (Dec 18), [Alignment](https://arena.ai/leaderboard/agent/alignment?rankBy=models) (Dec 13 snapshot, preliminary), [methodology](https://arena.ai/blog/introducing-the-agent-arena-index). Random model assignment; Arena traces and normalized signals, not owner/Codex evaluation.
+- **LLM-judged fiction:** [Lech Mazur dated panel](https://github.com/lechmazur/writing/blob/main/data/writing_flash1214_20261214/README.md) (Dec 14); matched story briefs, bootstrapped uncertainty; not human preference.
+- **Third-party engineering experiments:** [CodeRabbit](https://www.coderabbit.ai/blog/gpt-6-3-astra-code-review) (Dec 11; commercial review pipeline; PR sets/configs differ); [community offline AGENTS.md experiment](https://github.com/kiteretsu903/codex-please-stop-overdefending) (Dec 13; small self-authored single-turn suite, not multi-turn proof).
+- **Provider:** [System card, section 4.1](https://deploymentsafety.openai.com/gpt-6-3-astra/model-safety-and-behavior) (launch; mixed alignment eval trends); [Dec 14 release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes), [shared usage](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits), [current pricing](https://learn.chatgpt.com/docs/pricing), [status history](https://status.openai.com/history) (retrieved Dec 19; changing policy, not independent data).
+- **Community / issue evidence:** [PCB comparison](https://www.reddit.com/r/codex/comments/1yj20jj/today_astra_63_did_my_job_i_couldnt_do/), [AtCoder](https://www.reddit.com/r/codex/comments/1yk0ciq/astra_63_medium_vs_gpt62_sol_claude_opus_55_and/), [CAD constraints follow-up](https://www.reddit.com/r/codex/comments/1ykkztu/its_time_to_be_honest_about_astra_63s_weaknesses/), [real-repo outcomes](https://community.openai.com/t/gpt-6-3-astra-on-a-real-software-project/1431006), [Meli retrospective](https://ai.thomasmeli.com/essays/getting-used-to-astra-6-3), [Zvi synthesis](https://thezvi.substack.com/p/almost-everybody-likes-astra-63), [quality drift and rollback correction](https://community.openai.com/t/astra-6-3-quality-drop-a-day-after-launch-and-new-guardrails/1431121), [metering investigation](https://community.openai.com/t/request-for-an-official-status-update-on-gpt-6-3-astra-usage-metering-issues/1435476), [cache incident #69179](https://github.com/openai/codex/issues/69179), [long-context quota logs #69340](https://github.com/openai/codex/issues/69340), [counterexample #69034](https://github.com/openai/codex/issues/69034). Self-reported observations; 8 days since release, provisional. Distinguish task success, scope/quality, cost and causation.
+
+## December 12, 2026: GPT-6.3 Astra launch snapshot
 
 **Provider:** https://openai.com/index/introducing-gpt-6-3-astra/ ; https://developers.openai.com/api/docs/models/gpt-6.3-astra ; https://developers.openai.com/api/docs/guides/persistent-reasoning ; https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex
 
